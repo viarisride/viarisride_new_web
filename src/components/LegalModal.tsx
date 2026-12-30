@@ -103,10 +103,6 @@ export default function LegalModal({
           <span>
             <a href={`mailto:${COMPANY_INFO.contactEmail}`}>
               {COMPANY_INFO.contactEmail}
-            </a>{' '}
-            ·{' '}
-            <a href={COMPANY_INFO.contactPhoneHref}>
-              {COMPANY_INFO.contactPhone}
             </a>
           </span>
         </div>

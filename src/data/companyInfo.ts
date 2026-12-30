@@ -13,15 +13,7 @@ export const COMPANY_INFO = {
   websiteUrl: 'https://www.viarisride.com',
   websiteHost: 'www.viarisride.com',
   contactEmail: 'admin@viarisride.com',
-  contactPhone: '+91 9866694931',
-  contactPhoneHref: 'tel:+919866694931',
-  registeredAddressLines: [
-    'Flat 307, Block 32, Rain Tree Park',
-    'Malaysian Township, KPHB 5th Phase, Kukatpally',
-    'Hyderabad, Telangana - 500085, India',
-  ],
-  registeredAddressOneLine:
-    'Flat 307, Block 32, Rain Tree Park, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad, Telangana 500085, India',
+  adminPortalUrl: 'https://web.viarisride.com/admin',
   relationshipSummary:
     'ViarisRide (Viaris Ride) is a proprietary digital mobility product and consumer-facing brand owned and operated by Viaris Technologies Private Limited.',
   relationshipDetail:
@@ -56,10 +48,8 @@ export const LEGAL_DOCUMENTS: ReadonlyArray<LegalDocumentTab> = [
           `Registered Legal Name: ${COMPANY_INFO.legalEntityName} (${COMPANY_INFO.entityType})`,
           `Corporate Identification Number (CIN): ${COMPANY_INFO.cin}`,
           `Brand / Product Name: ${COMPANY_INFO.brandName} (${COMPANY_INFO.displayBrandName})`,
-          `Registered Office Address: ${COMPANY_INFO.registeredAddressOneLine}`,
           `Official Website: ${COMPANY_INFO.websiteUrl}`,
           `Official Contact Email: ${COMPANY_INFO.contactEmail}`,
-          `Authorised Contact Number: ${COMPANY_INFO.contactPhone}`,
         ],
       },
       {
@@ -95,7 +85,7 @@ export const LEGAL_DOCUMENTS: ReadonlyArray<LegalDocumentTab> = [
       {
         heading: 'Data Controller',
         paragraphs: [
-          `Personal data processed through ${COMPANY_INFO.brandName} is controlled by ${COMPANY_INFO.legalEntityName} (CIN: ${COMPANY_INFO.cin}), Registered Office: ${COMPANY_INFO.registeredAddressOneLine}.`,
+          `Personal data processed through ${COMPANY_INFO.brandName} is controlled by ${COMPANY_INFO.legalEntityName} (CIN: ${COMPANY_INFO.cin}).`,
         ],
       },
       {
@@ -109,7 +99,7 @@ export const LEGAL_DOCUMENTS: ReadonlyArray<LegalDocumentTab> = [
       {
         heading: 'Privacy Requests & Grievance Contact',
         paragraphs: [
-          `To access, update, or request deletion of your account information, or for any privacy concern, contact ${COMPANY_INFO.contactEmail} or call ${COMPANY_INFO.contactPhone}.`,
+          `To access, update, or request deletion of your account information, or for any privacy concern, contact ${COMPANY_INFO.contactEmail}.`,
         ],
       },
     ],
@@ -140,7 +130,7 @@ export const LEGAL_DOCUMENTS: ReadonlyArray<LegalDocumentTab> = [
       {
         heading: 'Grievances & Support',
         paragraphs: [
-          `For platform support or grievance redressal under applicable Indian law, write to ${COMPANY_INFO.contactEmail} or reach us at ${COMPANY_INFO.registeredAddressOneLine}.`,
+          `For platform support or grievance redressal under applicable Indian law, write to ${COMPANY_INFO.contactEmail}.`,
         ],
       },
     ],
@@ -165,4 +155,3 @@ export const LEGAL_DOCUMENTS: ReadonlyArray<LegalDocumentTab> = [
     ],
   },
 ];
-

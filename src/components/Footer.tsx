@@ -6,8 +6,7 @@ import {
   Instagram,
   Linkedin,
   Mail,
-  MapPin,
-  Phone,
+  ShieldCheck,
   Youtube,
 } from 'lucide-react';
 import { COMPANY_INFO, type LegalSectionId } from '../data/companyInfo';
@@ -39,7 +38,7 @@ const groups = [
       { label: 'Privacy policy', href: '#privacy', legalId: 'privacy' as LegalSectionId },
       { label: 'Terms of service', href: '#terms', legalId: 'terms' as LegalSectionId },
       { label: 'Community guidelines', href: '#community-guidelines', legalId: 'community-guidelines' as LegalSectionId },
-      { label: 'Registered office', href: '#contact-us' },
+      { label: 'Admin panel', href: COMPANY_INFO.adminPortalUrl, external: true },
     ],
   },
 ];
@@ -102,6 +101,8 @@ export default function Footer() {
                   <a
                     key={link.label}
                     href={link.href}
+                    target={'external' in link && link.external ? '_blank' : undefined}
+                    rel={'external' in link && link.external ? 'noreferrer' : undefined}
                     onClick={
                       'legalId' in link && link.legalId
                         ? (event) => openLegal(link.legalId!, event)
@@ -156,27 +157,33 @@ export default function Footer() {
 
           <div className="vr-footer__contact">
             <p className="vr-footer__corporate-kicker">
-              <MapPin size={13} aria-hidden="true" />
-              REGISTERED OFFICE &amp; CONTACT US
+              <Mail size={13} aria-hidden="true" />
+              OFFICIAL CONTACT &amp; PORTALS
             </p>
-            <address className="vr-footer__address">
+            <div className="vr-footer__org-summary">
               <strong>{COMPANY_INFO.legalEntityName}</strong>
-              {COMPANY_INFO.registeredAddressLines.map((line) => (
-                <span key={line}>{line}</span>
-              ))}
-            </address>
+              <span>{COMPANY_INFO.entityType} · CIN: {COMPANY_INFO.cin}</span>
+            </div>
             <div className="vr-footer__contact-links">
               <a href={`mailto:${COMPANY_INFO.contactEmail}`}>
                 <Mail size={14} aria-hidden="true" />
                 {COMPANY_INFO.contactEmail}
               </a>
-              <a href={COMPANY_INFO.contactPhoneHref}>
-                <Phone size={14} aria-hidden="true" />
-                {COMPANY_INFO.contactPhone}
-              </a>
               <a href={COMPANY_INFO.websiteUrl} target="_blank" rel="noreferrer">
                 <Globe size={14} aria-hidden="true" />
                 {COMPANY_INFO.websiteHost}
+              </a>
+            </div>
+            <div className="vr-footer__admin-wrap">
+              <a
+                className="vr-footer__admin-link"
+                href={COMPANY_INFO.adminPortalUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <ShieldCheck size={15} aria-hidden="true" />
+                Admin Panel
+                <ArrowUpRight size={14} aria-hidden="true" />
               </a>
             </div>
           </div>
