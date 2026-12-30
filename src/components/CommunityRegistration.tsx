@@ -71,7 +71,7 @@ export default function CommunityRegistration() {
   }
 
   return (
-    <section className="community-registration" aria-labelledby="community-registration-title">
+    <section className="community-registration" id="community-registration" aria-labelledby="community-registration-title">
       <div className="community-registration__inner">
         <div className="community-registration__intro">
           <span className="community-registration__eyebrow"><i /> COMMUNITY PARTNERSHIPS</span>
